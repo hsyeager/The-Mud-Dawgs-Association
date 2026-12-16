@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:40:53.090Z",
+  "generatedAt": "2026-12-16T20:54:44.900Z",
   "leagueName": "The Mud Dawgs Association",
   "currentLeagueId": "1334759252635447296",
   "firstSeason": "2023",
@@ -628,7 +628,7 @@
       "season": "2026",
       "leagueId": "1334759252635447296",
       "name": "The Mud Dawgs Association",
-      "status": "in_season",
+      "status": "post_season",
       "totalRosters": 12,
       "rosterPositions": [
         "QB",
@@ -661,23 +661,47 @@
           "rosterId": 3,
           "ownerId": "737802381139513344",
           "teamName": "Dane County Demons",
-          "wins": 10,
+          "wins": 11,
           "losses": 3,
           "ties": 0,
-          "pointsFor": 1881.44,
-          "pointsAgainst": 1538.1,
+          "pointsFor": 2024.78,
+          "pointsAgainst": 1655.52,
           "moves": 0,
-          "waiverBudgetUsed": 39
+          "waiverBudgetUsed": 49
+        },
+        {
+          "rosterId": 1,
+          "ownerId": "732737495225192448",
+          "teamName": "Tate’s Bookies",
+          "wins": 10,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1868.78,
+          "pointsAgainst": 1711.68,
+          "moves": 0,
+          "waiverBudgetUsed": 13
         },
         {
           "rosterId": 8,
           "ownerId": "720717781959516160",
           "teamName": "Shit ass Football Team",
           "wins": 10,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pointsFor": 1709.62,
-          "pointsAgainst": 1430.99,
+          "pointsFor": 1841.46,
+          "pointsAgainst": 1585.04,
+          "moves": 0,
+          "waiverBudgetUsed": 100
+        },
+        {
+          "rosterId": 4,
+          "ownerId": "737756317862805504",
+          "teamName": "StribClub Boutte Clappers",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1977.78,
+          "pointsAgainst": 1650.66,
           "moves": 0,
           "waiverBudgetUsed": 100
         },
@@ -686,70 +710,34 @@
           "ownerId": "740274063263600640",
           "teamName": "nalyd33",
           "wins": 9,
-          "losses": 4,
-          "ties": 0,
-          "pointsFor": 1810.18,
-          "pointsAgainst": 1618.02,
-          "moves": 0,
-          "waiverBudgetUsed": 34
-        },
-        {
-          "rosterId": 1,
-          "ownerId": "732737495225192448",
-          "teamName": "Tate’s Bookies",
-          "wins": 9,
-          "losses": 4,
-          "ties": 0,
-          "pointsFor": 1717.96,
-          "pointsAgainst": 1579.84,
-          "moves": 0,
-          "waiverBudgetUsed": 13
-        },
-        {
-          "rosterId": 4,
-          "ownerId": "737756317862805504",
-          "teamName": "StribClub Boutte Clappers",
-          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pointsFor": 1859.76,
-          "pointsAgainst": 1535.08,
+          "pointsFor": 1909.8,
+          "pointsAgainst": 1751.4,
           "moves": 0,
-          "waiverBudgetUsed": 100
+          "waiverBudgetUsed": 34
         },
         {
           "rosterId": 2,
           "ownerId": "736446609587642368",
           "teamName": "Han Dynasty",
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pointsFor": 1569.18,
-          "pointsAgainst": 1606.6,
+          "pointsFor": 1686.6,
+          "pointsAgainst": 1749.94,
           "moves": 0,
           "waiverBudgetUsed": 24
-        },
-        {
-          "rosterId": 6,
-          "ownerId": "738618627477114880",
-          "teamName": "Club Chi(PZ)",
-          "wins": 5,
-          "losses": 8,
-          "ties": 0,
-          "pointsFor": 1389.86,
-          "pointsAgainst": 1530.74,
-          "moves": 0,
-          "waiverBudgetUsed": 100
         },
         {
           "rosterId": 5,
           "ownerId": "738438097477447680",
           "teamName": "She Dobbin on my Chubb",
-          "wins": 5,
+          "wins": 6,
           "losses": 8,
           "ties": 0,
-          "pointsFor": 1376.04,
-          "pointsAgainst": 1633.34,
+          "pointsFor": 1509.42,
+          "pointsAgainst": 1732.96,
           "moves": 0,
           "waiverBudgetUsed": 100
         },
@@ -757,54 +745,66 @@
           "rosterId": 10,
           "ownerId": "992196085282050048",
           "teamName": "Herberts and Spices",
-          "wins": 4,
+          "wins": 5,
           "losses": 9,
           "ties": 0,
-          "pointsFor": 1460.36,
-          "pointsAgainst": 1610.6,
+          "pointsFor": 1614.4,
+          "pointsAgainst": 1742.44,
           "moves": 0,
           "waiverBudgetUsed": 83
+        },
+        {
+          "rosterId": 6,
+          "ownerId": "738618627477114880",
+          "teamName": "Club Chi(PZ)",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1521.7,
+          "pointsAgainst": 1681.56,
+          "moves": 0,
+          "waiverBudgetUsed": 100
         },
         {
           "rosterId": 11,
           "ownerId": "609095186970124288",
           "teamName": "The KING Shadonkeys",
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pointsFor": 1432.6,
-          "pointsAgainst": 1701.46,
+          "pointsFor": 1548.18,
+          "pointsAgainst": 1819.48,
           "moves": 0,
           "waiverBudgetUsed": 0
+        },
+        {
+          "rosterId": 9,
+          "ownerId": "740291920076664832",
+          "teamName": "Young Rich Njigba’s",
+          "wins": 4,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1527.08,
+          "pointsAgainst": 1704.74,
+          "moves": 0,
+          "waiverBudgetUsed": 30
         },
         {
           "rosterId": 7,
           "ownerId": "736443173223686144",
           "teamName": "Stringer Bell’s Ballers",
           "wins": 4,
-          "losses": 9,
-          "ties": 0,
-          "pointsFor": 1371.22,
-          "pointsAgainst": 1602.72,
-          "moves": 0,
-          "waiverBudgetUsed": 100
-        },
-        {
-          "rosterId": 9,
-          "ownerId": "740291920076664832",
-          "teamName": "Young Rich Njigba’s",
-          "wins": 3,
           "losses": 10,
           "ties": 0,
-          "pointsFor": 1391.76,
-          "pointsAgainst": 1582.48,
+          "pointsFor": 1493.48,
+          "pointsAgainst": 1738.04,
           "moves": 0,
-          "waiverBudgetUsed": 30
+          "waiverBudgetUsed": 100
         }
       ],
       "placements": [],
       "championOwnerId": null,
-      "tradeCount": 11
+      "tradeCount": 14
     }
   ],
   "franchises": [
@@ -839,13 +839,13 @@
         }
       ],
       "career": {
-        "wins": 42,
+        "wins": 43,
         "losses": 13,
         "ties": 0,
-        "pointsFor": 8071.1,
-        "pointsAgainst": 6659.200000000001,
+        "pointsFor": 8214.44,
+        "pointsAgainst": 6776.620000000001,
         "titles": 0,
-        "trades": 26,
+        "trades": 27,
         "seasons": 4
       }
     },
@@ -888,13 +888,13 @@
         }
       ],
       "career": {
-        "wins": 35,
+        "wins": 36,
         "losses": 20,
         "ties": 0,
-        "pointsFor": 7159.080000000001,
-        "pointsAgainst": 6657.76,
+        "pointsFor": 7277.1,
+        "pointsAgainst": 6773.34,
         "titles": 2,
-        "trades": 17,
+        "trades": 19,
         "seasons": 4
       }
     },
@@ -929,13 +929,13 @@
         }
       ],
       "career": {
-        "wins": 34,
+        "wins": 35,
         "losses": 21,
         "ties": 0,
-        "pointsFor": 6895.72,
-        "pointsAgainst": 6623.660000000001,
+        "pointsFor": 7029.1,
+        "pointsAgainst": 6723.280000000001,
         "titles": 1,
-        "trades": 5,
+        "trades": 6,
         "seasons": 4
       }
     },
@@ -982,11 +982,11 @@
         }
       ],
       "career": {
-        "wins": 30,
+        "wins": 31,
         "losses": 25,
         "ties": 0,
-        "pointsFor": 7080.76,
-        "pointsAgainst": 6704.240000000001,
+        "pointsFor": 7231.58,
+        "pointsAgainst": 6836.080000000001,
         "titles": 0,
         "trades": 15,
         "seasons": 4
@@ -1024,12 +1024,12 @@
       ],
       "career": {
         "wins": 28,
-        "losses": 27,
+        "losses": 28,
         "ties": 0,
-        "pointsFor": 6624.92,
-        "pointsAgainst": 6679.34,
+        "pointsFor": 6756.76,
+        "pointsAgainst": 6830.16,
         "titles": 0,
-        "trades": 17,
+        "trades": 19,
         "seasons": 4
       }
     },
@@ -1065,10 +1065,10 @@
       ],
       "career": {
         "wins": 26,
-        "losses": 29,
+        "losses": 30,
         "ties": 0,
-        "pointsFor": 6859.68,
-        "pointsAgainst": 6865.379999999999,
+        "pointsFor": 6959.3,
+        "pointsAgainst": 6998.76,
         "titles": 0,
         "trades": 5,
         "seasons": 4
@@ -1109,13 +1109,58 @@
         }
       ],
       "career": {
-        "wins": 25,
+        "wins": 26,
         "losses": 30,
         "ties": 0,
-        "pointsFor": 6012.860000000001,
-        "pointsAgainst": 6573.08,
+        "pointsFor": 6148.18,
+        "pointsAgainst": 6695.34,
         "titles": 0,
         "trades": 11,
+        "seasons": 4
+      }
+    },
+    {
+      "ownerId": "992196085282050048",
+      "displayName": "JDDanielson",
+      "teamName": "Herberts and Spices",
+      "avatar": null,
+      "sleeperAvatar": "e7af4deab0289b4f5505646424895246",
+      "teamNames": [
+        {
+          "name": "JDDanielson",
+          "season": "2023"
+        },
+        {
+          "name": "Herberts and Spices",
+          "season": "2025"
+        }
+      ],
+      "seasons": [
+        {
+          "season": "2023",
+          "rosterId": 10
+        },
+        {
+          "season": "2024",
+          "rosterId": 10
+        },
+        {
+          "season": "2025",
+          "rosterId": 10
+        },
+        {
+          "season": "2026",
+          "rosterId": 10
+        }
+      ],
+      "career": {
+        "wins": 25,
+        "losses": 31,
+        "ties": 0,
+        "pointsFor": 6902.82,
+        "pointsAgainst": 6859.98,
+        "titles": 0,
+        "trades": 6,
         "seasons": 4
       }
     },
@@ -1163,55 +1208,10 @@
       ],
       "career": {
         "wins": 24,
-        "losses": 31,
+        "losses": 32,
         "ties": 0,
-        "pointsFor": 6757.92,
-        "pointsAgainst": 6955.8,
-        "titles": 0,
-        "trades": 6,
-        "seasons": 4
-      }
-    },
-    {
-      "ownerId": "992196085282050048",
-      "displayName": "JDDanielson",
-      "teamName": "Herberts and Spices",
-      "avatar": null,
-      "sleeperAvatar": "e7af4deab0289b4f5505646424895246",
-      "teamNames": [
-        {
-          "name": "JDDanielson",
-          "season": "2023"
-        },
-        {
-          "name": "Herberts and Spices",
-          "season": "2025"
-        }
-      ],
-      "seasons": [
-        {
-          "season": "2023",
-          "rosterId": 10
-        },
-        {
-          "season": "2024",
-          "rosterId": 10
-        },
-        {
-          "season": "2025",
-          "rosterId": 10
-        },
-        {
-          "season": "2026",
-          "rosterId": 10
-        }
-      ],
-      "career": {
-        "wins": 24,
-        "losses": 31,
-        "ties": 0,
-        "pointsFor": 6748.78,
-        "pointsAgainst": 6728.139999999999,
+        "pointsFor": 6873.5,
+        "pointsAgainst": 7073.82,
         "titles": 0,
         "trades": 6,
         "seasons": 4
@@ -1249,10 +1249,10 @@
       ],
       "career": {
         "wins": 24,
-        "losses": 31,
+        "losses": 32,
         "ties": 0,
-        "pointsFor": 6316.72,
-        "pointsAgainst": 6796.299999999999,
+        "pointsFor": 6434.139999999999,
+        "pointsAgainst": 6939.639999999999,
         "titles": 0,
         "trades": 5,
         "seasons": 4
@@ -1294,10 +1294,10 @@
       ],
       "career": {
         "wins": 21,
-        "losses": 34,
+        "losses": 35,
         "ties": 0,
-        "pointsFor": 6446.86,
-        "pointsAgainst": 6738.03,
+        "pointsFor": 6578.7,
+        "pointsAgainst": 6892.08,
         "titles": 0,
         "trades": 22,
         "seasons": 4
@@ -1335,10 +1335,10 @@
       ],
       "career": {
         "wins": 17,
-        "losses": 38,
+        "losses": 39,
         "ties": 0,
-        "pointsFor": 5988.2,
-        "pointsAgainst": 6981.660000000001,
+        "pointsFor": 6110.459999999999,
+        "pointsAgainst": 7116.9800000000005,
         "titles": 0,
         "trades": 8,
         "seasons": 4
@@ -1346,6 +1346,148 @@
     }
   ],
   "trades": [
+    {
+      "id": "1438372222262595584",
+      "season": "2026",
+      "week": 14,
+      "created": 1797297170752,
+      "sides": [
+        {
+          "rosterId": 4,
+          "ownerId": "737756317862805504",
+          "playersIn": [
+            "1166"
+          ],
+          "playersOut": [
+            "12536"
+          ],
+          "picksIn": [],
+          "picksOut": [
+            {
+              "season": "2027",
+              "round": 4,
+              "originalOwnerId": "737756317862805504",
+              "originalRosterId": 4
+            }
+          ],
+          "faabIn": 0,
+          "faabOut": 0
+        },
+        {
+          "rosterId": 5,
+          "ownerId": "738438097477447680",
+          "playersIn": [
+            "12536"
+          ],
+          "playersOut": [
+            "1166"
+          ],
+          "picksIn": [
+            {
+              "season": "2027",
+              "round": 4,
+              "originalOwnerId": "737756317862805504",
+              "originalRosterId": 4
+            }
+          ],
+          "picksOut": [],
+          "faabIn": 0,
+          "faabOut": 0
+        }
+      ]
+    },
+    {
+      "id": "1438015506874404864",
+      "season": "2026",
+      "week": 14,
+      "created": 1797212123176,
+      "sides": [
+        {
+          "rosterId": 3,
+          "ownerId": "737802381139513344",
+          "playersIn": [
+            "3163"
+          ],
+          "playersOut": [],
+          "picksIn": [],
+          "picksOut": [
+            {
+              "season": "2027",
+              "round": 1,
+              "originalOwnerId": "737802381139513344",
+              "originalRosterId": 3
+            }
+          ],
+          "faabIn": 0,
+          "faabOut": 0
+        },
+        {
+          "rosterId": 6,
+          "ownerId": "738618627477114880",
+          "playersIn": [],
+          "playersOut": [
+            "3163"
+          ],
+          "picksIn": [
+            {
+              "season": "2027",
+              "round": 1,
+              "originalOwnerId": "737802381139513344",
+              "originalRosterId": 3
+            }
+          ],
+          "picksOut": [],
+          "faabIn": 0,
+          "faabOut": 0
+        }
+      ]
+    },
+    {
+      "id": "1437623714433732608",
+      "season": "2026",
+      "week": 14,
+      "created": 1797118712579,
+      "sides": [
+        {
+          "rosterId": 4,
+          "ownerId": "737756317862805504",
+          "playersIn": [
+            "5967"
+          ],
+          "playersOut": [],
+          "picksIn": [],
+          "picksOut": [
+            {
+              "season": "2027",
+              "round": 2,
+              "originalOwnerId": "737756317862805504",
+              "originalRosterId": 4
+            }
+          ],
+          "faabIn": 0,
+          "faabOut": 0
+        },
+        {
+          "rosterId": 6,
+          "ownerId": "738618627477114880",
+          "playersIn": [],
+          "playersOut": [
+            "5967"
+          ],
+          "picksIn": [
+            {
+              "season": "2027",
+              "round": 2,
+              "originalOwnerId": "737756317862805504",
+              "originalRosterId": 4
+            }
+          ],
+          "picksOut": [],
+          "faabIn": 0,
+          "faabOut": 0
+        }
+      ]
+    },
     {
       "id": "1431478570735140864",
       "season": "2026",
@@ -11647,7 +11789,7 @@
             },
             {
               "slot": "WR",
-              "playerId": "12519"
+              "playerId": "10229"
             },
             {
               "slot": "WR",
@@ -11671,19 +11813,19 @@
             }
           ],
           "bench": [
-            "10229",
             "11557",
             "11603",
             "11618",
             "11624",
             "11628",
             "11635",
+            "11655",
             "12510",
+            "12519",
             "7526",
             "8130",
             "8408",
-            "9224",
-            "9479"
+            "9224"
           ],
           "taxi": [
             "13275",
@@ -11691,11 +11833,10 @@
             "13421"
           ],
           "reserve": [
-            "11655",
             "4017",
             "5892"
           ],
-          "total": 28
+          "total": 27
         },
         {
           "rosterId": 2,
@@ -11719,11 +11860,11 @@
             },
             {
               "slot": "WR",
-              "playerId": "9501"
+              "playerId": "5872"
             },
             {
               "slot": "WR",
-              "playerId": "4039"
+              "playerId": "11625"
             },
             {
               "slot": "TE",
@@ -11731,7 +11872,7 @@
             },
             {
               "slot": "FLEX",
-              "playerId": "7543"
+              "playerId": "4177"
             },
             {
               "slot": "SUPER_FLEX",
@@ -11741,27 +11882,26 @@
           "bench": [
             "11256",
             "11579",
-            "11625",
             "12504",
             "13269",
-            "2197",
-            "4177",
-            "5872",
+            "4039",
             "5995",
             "6039",
             "7002",
             "7527",
-            "8127"
+            "7543",
+            "8127",
+            "9225",
+            "9501"
           ],
           "taxi": [
             "13348",
             "13402"
           ],
           "reserve": [
-            "4950",
-            "9225"
+            "4950"
           ],
-          "total": 26
+          "total": 25
         },
         {
           "rosterId": 3,
@@ -11797,27 +11937,27 @@
             },
             {
               "slot": "FLEX",
-              "playerId": "7611"
+              "playerId": "6813"
             },
             {
               "slot": "SUPER_FLEX",
-              "playerId": "6813"
+              "playerId": "3163"
             }
           ],
           "bench": [
             "11586",
-            "12467",
             "12493",
             "12499",
             "12545",
+            "12787",
             "13285",
             "13712",
             "2133",
             "4972",
             "6783",
             "7021",
-            "8154",
-            "8172"
+            "7611",
+            "8154"
           ],
           "taxi": [
             "13411",
@@ -11837,7 +11977,7 @@
           "starters": [
             {
               "slot": "QB",
-              "playerId": "11292"
+              "playerId": "3294"
             },
             {
               "slot": "RB",
@@ -11845,7 +11985,7 @@
             },
             {
               "slot": "RB",
-              "playerId": "8228"
+              "playerId": "5967"
             },
             {
               "slot": "WR",
@@ -11857,7 +11997,7 @@
             },
             {
               "slot": "WR",
-              "playerId": "13281"
+              "playerId": "6786"
             },
             {
               "slot": "TE",
@@ -11869,23 +12009,23 @@
             },
             {
               "slot": "SUPER_FLEX",
-              "playerId": "6803"
+              "playerId": "1166"
             }
           ],
           "bench": [
+            "11292",
             "11581",
-            "11626",
             "11630",
             "11648",
             "11783",
+            "12520",
             "12529",
             "12540",
-            "3294",
+            "13281",
             "5870",
             "6130",
-            "6786",
-            "7049",
-            "9508"
+            "6803",
+            "8228"
           ],
           "taxi": [
             "13270",
@@ -11895,8 +12035,8 @@
           ],
           "reserve": [
             "12508",
-            "12536",
-            "13417"
+            "13417",
+            "9508"
           ],
           "total": 29
         },
@@ -11906,7 +12046,7 @@
           "starters": [
             {
               "slot": "QB",
-              "playerId": "1166"
+              "playerId": "9229"
             },
             {
               "slot": "RB",
@@ -11922,11 +12062,11 @@
             },
             {
               "slot": "WR",
-              "playerId": "5947"
+              "playerId": "13276"
             },
             {
               "slot": "WR",
-              "playerId": "11834"
+              "playerId": "10213"
             },
             {
               "slot": "TE",
@@ -11934,7 +12074,7 @@
             },
             {
               "slot": "FLEX",
-              "playerId": "10213"
+              "playerId": "5947"
             },
             {
               "slot": "SUPER_FLEX",
@@ -11942,10 +12082,11 @@
             }
           ],
           "bench": [
+            "11834",
             "12482",
             "12483",
             "12517",
-            "13276",
+            "12536",
             "13286",
             "13394",
             "13424",
@@ -11953,8 +12094,7 @@
             "5012",
             "5859",
             "6806",
-            "8210",
-            "9229"
+            "8210"
           ],
           "taxi": [
             "13347",
@@ -11973,15 +12113,15 @@
           "starters": [
             {
               "slot": "QB",
-              "playerId": "3163"
+              "playerId": "4943"
             },
             {
               "slot": "RB",
-              "playerId": "11584"
+              "playerId": "12489"
             },
             {
               "slot": "RB",
-              "playerId": "5967"
+              "playerId": "12472"
             },
             {
               "slot": "WR",
@@ -11989,7 +12129,7 @@
             },
             {
               "slot": "WR",
-              "playerId": "13294"
+              "playerId": "13317"
             },
             {
               "slot": "WR",
@@ -12001,7 +12141,7 @@
             },
             {
               "slot": "FLEX",
-              "playerId": "12489"
+              "playerId": "10218"
             },
             {
               "slot": "SUPER_FLEX",
@@ -12009,32 +12149,30 @@
             }
           ],
           "bench": [
-            "10218",
-            "11600",
-            "12521",
+            "11584",
+            "11643",
+            "11762",
             "12547",
-            "12700",
             "13293",
+            "13294",
+            "13297",
             "13301",
-            "2315",
+            "13311",
             "3321",
             "4066",
-            "4943",
             "8110",
             "9486"
           ],
           "taxi": [
-            "13311",
-            "13317",
             "13335",
             "13401"
           ],
           "reserve": [
             "11651",
-            "4137",
-            "4454"
+            "12521",
+            "4137"
           ],
-          "total": 29
+          "total": 27
         },
         {
           "rosterId": 7,
@@ -12046,11 +12184,11 @@
             },
             {
               "slot": "RB",
-              "playerId": "12533"
+              "playerId": "12507"
             },
             {
               "slot": "RB",
-              "playerId": "11576"
+              "playerId": "12490"
             },
             {
               "slot": "WR",
@@ -12070,7 +12208,7 @@
             },
             {
               "slot": "FLEX",
-              "playerId": "12507"
+              "playerId": "12533"
             },
             {
               "slot": "SUPER_FLEX",
@@ -12078,9 +12216,9 @@
             }
           ],
           "bench": [
+            "11576",
             "11583",
             "12485",
-            "12490",
             "12491",
             "12535",
             "5854",
@@ -12111,7 +12249,7 @@
           "starters": [
             {
               "slot": "QB",
-              "playerId": "6770"
+              "playerId": "9758"
             },
             {
               "slot": "RB",
@@ -12119,11 +12257,11 @@
             },
             {
               "slot": "RB",
-              "playerId": "12495"
+              "playerId": "12527"
             },
             {
               "slot": "WR",
-              "playerId": "7564"
+              "playerId": "8144"
             },
             {
               "slot": "WR",
@@ -12131,32 +12269,32 @@
             },
             {
               "slot": "WR",
-              "playerId": "8144"
+              "playerId": "7564"
             },
             {
               "slot": "TE",
-              "playerId": "12502"
+              "playerId": "10236"
             },
             {
               "slot": "FLEX",
-              "playerId": "11646"
+              "playerId": "9487"
             },
             {
               "slot": "SUPER_FLEX",
-              "playerId": "9758"
+              "playerId": "6770"
             }
           ],
           "bench": [
-            "10236",
-            "12494",
+            "11646",
+            "12495",
             "12498",
+            "12502",
             "12509",
-            "12527",
-            "13287",
             "13670",
+            "19",
             "5001",
             "5022",
-            "9487",
+            "8205",
             "9502",
             "9504",
             "9506"
@@ -12169,8 +12307,8 @@
           ],
           "reserve": [
             "10232",
-            "8188",
-            "8205"
+            "13287",
+            "8188"
           ],
           "total": 29
         },
@@ -12204,11 +12342,11 @@
             },
             {
               "slot": "TE",
-              "playerId": "3214"
+              "playerId": "3271"
             },
             {
               "slot": "FLEX",
-              "playerId": "3271"
+              "playerId": "13274"
             },
             {
               "slot": "SUPER_FLEX",
@@ -12220,9 +12358,9 @@
             "11577",
             "12530",
             "12718",
-            "13274",
             "13330",
             "1479",
+            "3214",
             "3976",
             "7567",
             "8111",
@@ -12273,30 +12411,30 @@
             },
             {
               "slot": "TE",
-              "playerId": "9484"
+              "playerId": "4033"
             },
             {
               "slot": "FLEX",
-              "playerId": "12512"
+              "playerId": "12469"
             },
             {
               "slot": "SUPER_FLEX",
-              "playerId": "6797"
+              "playerId": "11562"
             }
           ],
           "bench": [
-            "11562",
             "11631",
             "11647",
-            "12469",
             "12497",
             "12500",
+            "12512",
             "13322",
             "13337",
             "2307",
-            "4033",
             "4035",
             "6768",
+            "6797",
+            "7694",
             "8136"
           ],
           "taxi": [
@@ -12306,9 +12444,10 @@
           ],
           "reserve": [
             "10222",
-            "11610"
+            "11610",
+            "9484"
           ],
-          "total": 27
+          "total": 28
         },
         {
           "rosterId": 11,
@@ -12387,7 +12526,7 @@
             },
             {
               "slot": "RB",
-              "playerId": "9221"
+              "playerId": "11729"
             },
             {
               "slot": "RB",
@@ -12421,7 +12560,6 @@
           "bench": [
             "11435",
             "11637",
-            "11729",
             "13264",
             "13288",
             "13333",
@@ -12430,6 +12568,7 @@
             "7553",
             "8122",
             "8134",
+            "9221",
             "9480",
             "96"
           ],
@@ -12450,135 +12589,135 @@
     "allPlay": [
       {
         "ownerId": "732737495225192448",
-        "actualWins": 30,
+        "actualWins": 31,
         "actualLosses": 25,
-        "allPlayWins": 337,
-        "allPlayGames": 605,
-        "actualPct": 0.5454545454545454,
-        "allPlayPct": 0.5570247933884298,
-        "luck": -0.011570247933884392,
-        "luckWins": -0.6363636363636416
+        "allPlayWins": 347,
+        "allPlayGames": 616,
+        "actualPct": 0.5535714285714286,
+        "allPlayPct": 0.5633116883116883,
+        "luck": -0.009740259740259716,
+        "luckWins": -0.5454545454545441
       },
       {
         "ownerId": "992196085282050048",
-        "actualWins": 24,
+        "actualWins": 25,
         "actualLosses": 31,
-        "allPlayWins": 295,
-        "allPlayGames": 605,
-        "actualPct": 0.43636363636363634,
-        "allPlayPct": 0.48760330578512395,
-        "luck": -0.05123966942148761,
+        "allPlayWins": 306,
+        "allPlayGames": 616,
+        "actualPct": 0.44642857142857145,
+        "allPlayPct": 0.4967532467532468,
+        "luck": -0.05032467532467533,
         "luckWins": -2.8181818181818183
       },
       {
         "ownerId": "736446609587642368",
         "actualWins": 24,
-        "actualLosses": 31,
-        "allPlayWins": 241,
-        "allPlayGames": 605,
-        "actualPct": 0.43636363636363634,
-        "allPlayPct": 0.39834710743801655,
-        "luck": 0.0380165289256198,
-        "luckWins": 2.090909090909089
+        "actualLosses": 32,
+        "allPlayWins": 243,
+        "allPlayGames": 616,
+        "actualPct": 0.42857142857142855,
+        "allPlayPct": 0.3944805194805195,
+        "luck": 0.03409090909090906,
+        "luckWins": 1.9090909090909074
       },
       {
         "ownerId": "740274063263600640",
         "actualWins": 26,
-        "actualLosses": 29,
+        "actualLosses": 30,
         "allPlayWins": 303,
-        "allPlayGames": 605,
-        "actualPct": 0.4727272727272727,
-        "allPlayPct": 0.5008264462809917,
-        "luck": -0.028099173553718992,
-        "luckWins": -1.5454545454545445
+        "allPlayGames": 616,
+        "actualPct": 0.4642857142857143,
+        "allPlayPct": 0.49188311688311687,
+        "luck": -0.027597402597402565,
+        "luckWins": -1.5454545454545436
       },
       {
         "ownerId": "737802381139513344",
-        "actualWins": 42,
+        "actualWins": 43,
         "actualLosses": 13,
-        "allPlayWins": 473,
-        "allPlayGames": 605,
-        "actualPct": 0.7636363636363637,
-        "allPlayPct": 0.7818181818181819,
-        "luck": -0.018181818181818188,
-        "luckWins": -1.0000000000000004
+        "allPlayWins": 482,
+        "allPlayGames": 616,
+        "actualPct": 0.7678571428571429,
+        "allPlayPct": 0.7824675324675324,
+        "luck": -0.014610389610389518,
+        "luckWins": -0.818181818181813
       },
       {
         "ownerId": "737756317862805504",
-        "actualWins": 35,
+        "actualWins": 36,
         "actualLosses": 20,
-        "allPlayWins": 363,
-        "allPlayGames": 605,
-        "actualPct": 0.6363636363636364,
-        "allPlayPct": 0.6,
-        "luck": 0.036363636363636376,
-        "luckWins": 2.000000000000001
+        "allPlayWins": 366,
+        "allPlayGames": 616,
+        "actualPct": 0.6428571428571429,
+        "allPlayPct": 0.5941558441558441,
+        "luck": 0.0487012987012988,
+        "luckWins": 2.727272727272733
       },
       {
         "ownerId": "738438097477447680",
-        "actualWins": 34,
+        "actualWins": 35,
         "actualLosses": 21,
-        "allPlayWins": 325,
-        "allPlayGames": 605,
-        "actualPct": 0.6181818181818182,
-        "allPlayPct": 0.5371900826446281,
-        "luck": 0.08099173553719008,
-        "luckWins": 4.454545454545454
+        "allPlayWins": 332,
+        "allPlayGames": 616,
+        "actualPct": 0.625,
+        "allPlayPct": 0.538961038961039,
+        "luck": 0.08603896103896103,
+        "luckWins": 4.8181818181818175
       },
       {
         "ownerId": "609095186970124288",
         "actualWins": 24,
-        "actualLosses": 31,
-        "allPlayWins": 311,
-        "allPlayGames": 605,
-        "actualPct": 0.43636363636363634,
-        "allPlayPct": 0.5140495867768595,
-        "luck": -0.07768595041322318,
-        "luckWins": -4.272727272727275
+        "actualLosses": 32,
+        "allPlayWins": 312,
+        "allPlayGames": 616,
+        "actualPct": 0.42857142857142855,
+        "allPlayPct": 0.5064935064935064,
+        "luck": -0.07792207792207789,
+        "luckWins": -4.3636363636363615
       },
       {
         "ownerId": "738618627477114880",
         "actualWins": 28,
-        "actualLosses": 27,
-        "allPlayWins": 279,
-        "allPlayGames": 605,
-        "actualPct": 0.509090909090909,
-        "allPlayPct": 0.46115702479338844,
-        "luck": 0.0479338842975206,
-        "luckWins": 2.636363636363633
+        "actualLosses": 28,
+        "allPlayWins": 284,
+        "allPlayGames": 616,
+        "actualPct": 0.5,
+        "allPlayPct": 0.461038961038961,
+        "luck": 0.038961038961038974,
+        "luckWins": 2.1818181818181825
       },
       {
         "ownerId": "736443173223686144",
         "actualWins": 17,
-        "actualLosses": 38,
-        "allPlayWins": 214,
-        "allPlayGames": 605,
-        "actualPct": 0.3090909090909091,
-        "allPlayPct": 0.3537190082644628,
-        "luck": -0.044628099173553704,
-        "luckWins": -2.4545454545454537
+        "actualLosses": 39,
+        "allPlayWins": 218,
+        "allPlayGames": 616,
+        "actualPct": 0.30357142857142855,
+        "allPlayPct": 0.3538961038961039,
+        "luck": -0.05032467532467533,
+        "luckWins": -2.8181818181818183
       },
       {
         "ownerId": "720717781959516160",
         "actualWins": 21,
-        "actualLosses": 34,
-        "allPlayWins": 267,
-        "allPlayGames": 605,
-        "actualPct": 0.38181818181818183,
-        "allPlayPct": 0.4413223140495868,
-        "luck": -0.05950413223140494,
-        "luckWins": -3.2727272727272716
+        "actualLosses": 35,
+        "allPlayWins": 272,
+        "allPlayGames": 616,
+        "actualPct": 0.375,
+        "allPlayPct": 0.44155844155844154,
+        "luck": -0.06655844155844154,
+        "luckWins": -3.727272727272726
       },
       {
         "ownerId": "740291920076664832",
-        "actualWins": 25,
+        "actualWins": 26,
         "actualLosses": 30,
-        "allPlayWins": 221,
-        "allPlayGames": 605,
-        "actualPct": 0.45454545454545453,
-        "allPlayPct": 0.3652892561983471,
-        "luck": 0.08925619834710741,
-        "luckWins": 4.909090909090907
+        "allPlayWins": 229,
+        "allPlayGames": 616,
+        "actualPct": 0.4642857142857143,
+        "allPlayPct": 0.3717532467532468,
+        "luck": 0.09253246753246752,
+        "luckWins": 5.181818181818182
       }
     ],
     "headToHead": [
@@ -12825,18 +12964,18 @@
       {
         "ownerId": "738438097477447680",
         "opponentOwnerId": "740274063263600640",
-        "wins": 3,
+        "wins": 4,
         "losses": 1,
         "ties": 0,
-        "pointsFor": 509.88
+        "pointsFor": 643.26
       },
       {
         "ownerId": "740274063263600640",
         "opponentOwnerId": "738438097477447680",
         "wins": 1,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pointsFor": 436.5
+        "pointsFor": 536.12
       },
       {
         "ownerId": "738618627477114880",
@@ -12858,17 +12997,17 @@
         "ownerId": "736443173223686144",
         "opponentOwnerId": "740291920076664832",
         "wins": 3,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "pointsFor": 473.24
+        "pointsFor": 595.5
       },
       {
         "ownerId": "740291920076664832",
         "opponentOwnerId": "736443173223686144",
-        "wins": 1,
+        "wins": 2,
         "losses": 3,
         "ties": 0,
-        "pointsFor": 390.97999999999996
+        "pointsFor": 526.3
       },
       {
         "ownerId": "732737495225192448",
@@ -12954,17 +13093,17 @@
         "ownerId": "720717781959516160",
         "opponentOwnerId": "992196085282050048",
         "wins": 1,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pointsFor": 450.58000000000004
+        "pointsFor": 582.4200000000001
       },
       {
         "ownerId": "992196085282050048",
         "opponentOwnerId": "720717781959516160",
-        "wins": 3,
+        "wins": 4,
         "losses": 1,
         "ties": 0,
-        "pointsFor": 507.1
+        "pointsFor": 661.14
       },
       {
         "ownerId": "732737495225192448",
@@ -12986,17 +13125,17 @@
         "ownerId": "736446609587642368",
         "opponentOwnerId": "737802381139513344",
         "wins": 0,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pointsFor": 532.28
+        "pointsFor": 649.6999999999999
       },
       {
         "ownerId": "737802381139513344",
         "opponentOwnerId": "736446609587642368",
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
         "ties": 0,
-        "pointsFor": 712.8
+        "pointsFor": 856.14
       },
       {
         "ownerId": "737756317862805504",
@@ -13257,18 +13396,18 @@
       {
         "ownerId": "732737495225192448",
         "opponentOwnerId": "738618627477114880",
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
         "ties": 0,
-        "pointsFor": 567.06
+        "pointsFor": 717.8799999999999
       },
       {
         "ownerId": "738618627477114880",
         "opponentOwnerId": "732737495225192448",
         "wins": 0,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pointsFor": 439.84000000000003
+        "pointsFor": 571.6800000000001
       },
       {
         "ownerId": "736446609587642368",
@@ -13401,18 +13540,18 @@
       {
         "ownerId": "737756317862805504",
         "opponentOwnerId": "609095186970124288",
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
         "ties": 0,
-        "pointsFor": 526.4399999999999
+        "pointsFor": 644.4599999999999
       },
       {
         "ownerId": "609095186970124288",
         "opponentOwnerId": "737756317862805504",
         "wins": 2,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "pointsFor": 485.53999999999996
+        "pointsFor": 601.12
       },
       {
         "ownerId": "738618627477114880",
@@ -13710,203 +13849,203 @@
     "powerRatings": [
       {
         "ownerId": "737802381139513344",
-        "mean": 147.43841584158417,
-        "stdev": 24.173259374307865,
-        "samples": 55
+        "mean": 147.28228571428573,
+        "stdev": 23.721322907666536,
+        "samples": 56
       },
       {
         "ownerId": "737756317862805504",
-        "mean": 134.4062376237624,
-        "stdev": 24.27190542119039,
-        "samples": 55
+        "mean": 133.782,
+        "stdev": 24.01086741655188,
+        "samples": 56
       },
       {
         "ownerId": "732737495225192448",
-        "mean": 131.650198019802,
-        "stdev": 24.922347857556765,
-        "samples": 55
+        "mean": 132.3804761904762,
+        "stdev": 24.71694883623862,
+        "samples": 56
       },
       {
         "ownerId": "740274063263600640",
-        "mean": 129.12920792079208,
-        "stdev": 25.995884296609535,
-        "samples": 55
+        "mean": 128.00504761904762,
+        "stdev": 26.114193755004703,
+        "samples": 56
       },
       {
         "ownerId": "720717781959516160",
-        "mean": 123.51891089108912,
-        "stdev": 26.211742301064252,
-        "samples": 55
+        "mean": 123.83590476190479,
+        "stdev": 25.7569241802863,
+        "samples": 56
       },
       {
         "ownerId": "609095186970124288",
-        "mean": 118.49148514851487,
-        "stdev": 22.24048940741765,
-        "samples": 55
+        "mean": 118.38057142857144,
+        "stdev": 21.8198667809895,
+        "samples": 56
       },
       {
         "ownerId": "738438097477447680",
-        "mean": 116.97999999999999,
-        "stdev": 25.29025296531274,
-        "samples": 55
+        "mean": 117.6047619047619,
+        "stdev": 25.00174127632067,
+        "samples": 56
       },
       {
         "ownerId": "992196085282050048",
-        "mean": 116.09277227722771,
-        "stdev": 24.165933825553235,
-        "samples": 55
+        "mean": 117.53838095238095,
+        "stdev": 24.789354305880973,
+        "samples": 56
       },
       {
         "ownerId": "736446609587642368",
-        "mean": 116.02039603960395,
-        "stdev": 21.633275154321055,
-        "samples": 55
+        "mean": 116.07371428571429,
+        "stdev": 21.218903308904967,
+        "samples": 56
       },
       {
         "ownerId": "738618627477114880",
-        "mean": 111.54267326732675,
-        "stdev": 22.199726222158418,
-        "samples": 55
+        "mean": 112.31590476190478,
+        "stdev": 22.116737906164538,
+        "samples": 56
       },
       {
         "ownerId": "740291920076664832",
-        "mean": 110.06742574257427,
-        "stdev": 22.647686269753827,
-        "samples": 55
+        "mean": 111.0294285714286,
+        "stdev": 22.732038407271236,
+        "samples": 56
       },
       {
         "ownerId": "736443173223686144",
-        "mean": 105.59,
-        "stdev": 23.924483937656216,
-        "samples": 55
+        "mean": 106.22504761904763,
+        "stdev": 23.68034843790499,
+        "samples": 56
       }
     ],
     "projection": {
       "season": "2026",
       "sims": 10000,
       "playoffTeams": 6,
-      "gamesRemaining": 6,
-      "gamesPlayed": 78,
+      "gamesRemaining": 0,
+      "gamesPlayed": 84,
       "results": [
         {
           "ownerId": "737802381139513344",
-          "currentWins": 10,
-          "projectedWins": 10.838,
+          "currentWins": 11,
+          "projectedWins": 11,
           "playoffOdds": 1,
-          "firstSeedOdds": 0.904,
-          "averageSeed": 1.0985,
-          "mean": 147.43841584158417,
-          "stdev": 24.173259374307865
+          "firstSeedOdds": 1,
+          "averageSeed": 1,
+          "mean": 147.28228571428573,
+          "stdev": 23.721322907666536
+        },
+        {
+          "ownerId": "732737495225192448",
+          "currentWins": 10,
+          "projectedWins": 10,
+          "playoffOdds": 1,
+          "firstSeedOdds": 0,
+          "averageSeed": 2,
+          "mean": 132.3804761904762,
+          "stdev": 24.71694883623862
         },
         {
           "ownerId": "720717781959516160",
           "currentWins": 10,
-          "projectedWins": 10.5773,
-          "playoffOdds": 1,
-          "firstSeedOdds": 0.0941,
-          "averageSeed": 2.4551,
-          "mean": 123.51891089108912,
-          "stdev": 26.211742301064252
-        },
-        {
-          "ownerId": "732737495225192448",
-          "currentWins": 9,
-          "projectedWins": 9.72,
+          "projectedWins": 10,
           "playoffOdds": 1,
           "firstSeedOdds": 0,
-          "averageSeed": 3.6432,
-          "mean": 131.650198019802,
-          "stdev": 24.922347857556765
+          "averageSeed": 3,
+          "mean": 123.83590476190479,
+          "stdev": 25.7569241802863
+        },
+        {
+          "ownerId": "737756317862805504",
+          "currentWins": 9,
+          "projectedWins": 9,
+          "playoffOdds": 1,
+          "firstSeedOdds": 0,
+          "averageSeed": 4,
+          "mean": 133.782,
+          "stdev": 24.01086741655188
         },
         {
           "ownerId": "740274063263600640",
           "currentWins": 9,
-          "projectedWins": 9.6225,
-          "playoffOdds": 1,
-          "firstSeedOdds": 0.0019,
-          "averageSeed": 3.253,
-          "mean": 129.12920792079208,
-          "stdev": 25.995884296609535
-        },
-        {
-          "ownerId": "737756317862805504",
-          "currentWins": 8,
-          "projectedWins": 8.6888,
+          "projectedWins": 9,
           "playoffOdds": 1,
           "firstSeedOdds": 0,
-          "averageSeed": 4.5502,
-          "mean": 134.4062376237624,
-          "stdev": 24.27190542119039
+          "averageSeed": 5,
+          "mean": 128.00504761904762,
+          "stdev": 26.114193755004703
         },
         {
           "ownerId": "736446609587642368",
           "currentWins": 7,
-          "projectedWins": 7.162,
+          "projectedWins": 7,
           "playoffOdds": 1,
           "firstSeedOdds": 0,
           "averageSeed": 6,
-          "mean": 116.02039603960395,
-          "stdev": 21.633275154321055
+          "mean": 116.07371428571429,
+          "stdev": 21.218903308904967
         },
         {
           "ownerId": "738438097477447680",
-          "currentWins": 5,
-          "projectedWins": 5.3775,
+          "currentWins": 6,
+          "projectedWins": 6,
           "playoffOdds": 0,
           "firstSeedOdds": 0,
-          "averageSeed": 8.1672,
-          "mean": 116.97999999999999,
-          "stdev": 25.29025296531274
+          "averageSeed": 7,
+          "mean": 117.6047619047619,
+          "stdev": 25.00174127632067
+        },
+        {
+          "ownerId": "992196085282050048",
+          "currentWins": 5,
+          "projectedWins": 5,
+          "playoffOdds": 0,
+          "firstSeedOdds": 0,
+          "averageSeed": 8,
+          "mean": 117.53838095238095,
+          "stdev": 24.789354305880973
         },
         {
           "ownerId": "738618627477114880",
           "currentWins": 5,
-          "projectedWins": 5.28,
+          "projectedWins": 5,
           "playoffOdds": 0,
           "firstSeedOdds": 0,
-          "averageSeed": 8.1345,
-          "mean": 111.54267326732675,
-          "stdev": 22.199726222158418
+          "averageSeed": 9,
+          "mean": 112.31590476190478,
+          "stdev": 22.116737906164538
         },
         {
           "ownerId": "736443173223686144",
           "currentWins": 4,
-          "projectedWins": 4.4533,
+          "projectedWins": 4,
           "playoffOdds": 0,
           "firstSeedOdds": 0,
-          "averageSeed": 10.6502,
-          "mean": 105.59,
-          "stdev": 23.924483937656216
-        },
-        {
-          "ownerId": "992196085282050048",
-          "currentWins": 4,
-          "projectedWins": 4.4227,
-          "playoffOdds": 0,
-          "firstSeedOdds": 0,
-          "averageSeed": 8.997,
-          "mean": 116.09277227722771,
-          "stdev": 24.165933825553235
+          "averageSeed": 12,
+          "mean": 106.22504761904763,
+          "stdev": 23.68034843790499
         },
         {
           "ownerId": "609095186970124288",
           "currentWins": 4,
-          "projectedWins": 4.3112,
+          "projectedWins": 4,
           "playoffOdds": 0,
           "firstSeedOdds": 0,
-          "averageSeed": 9.6568,
-          "mean": 118.49148514851487,
-          "stdev": 22.24048940741765
+          "averageSeed": 10,
+          "mean": 118.38057142857144,
+          "stdev": 21.8198667809895
         },
         {
           "ownerId": "740291920076664832",
-          "currentWins": 3,
-          "projectedWins": 3.5467,
+          "currentWins": 4,
+          "projectedWins": 4,
           "playoffOdds": 0,
           "firstSeedOdds": 0,
-          "averageSeed": 11.3943,
-          "mean": 110.06742574257427,
-          "stdev": 22.647686269753827
+          "averageSeed": 11,
+          "mean": 111.0294285714286,
+          "stdev": 22.732038407271236
         }
       ]
     },
@@ -17228,6 +17367,66 @@
             "week": 13,
             "ownerId": "740274063263600640",
             "points": 131.6
+          },
+          {
+            "week": 14,
+            "ownerId": "732737495225192448",
+            "points": 150.82
+          },
+          {
+            "week": 14,
+            "ownerId": "738618627477114880",
+            "points": 131.84
+          },
+          {
+            "week": 14,
+            "ownerId": "736446609587642368",
+            "points": 117.42
+          },
+          {
+            "week": 14,
+            "ownerId": "737802381139513344",
+            "points": 143.34
+          },
+          {
+            "week": 14,
+            "ownerId": "737756317862805504",
+            "points": 118.02
+          },
+          {
+            "week": 14,
+            "ownerId": "609095186970124288",
+            "points": 115.58
+          },
+          {
+            "week": 14,
+            "ownerId": "738438097477447680",
+            "points": 133.38
+          },
+          {
+            "week": 14,
+            "ownerId": "740274063263600640",
+            "points": 99.62
+          },
+          {
+            "week": 14,
+            "ownerId": "736443173223686144",
+            "points": 122.26
+          },
+          {
+            "week": 14,
+            "ownerId": "740291920076664832",
+            "points": 135.32
+          },
+          {
+            "week": 14,
+            "ownerId": "720717781959516160",
+            "points": 131.84
+          },
+          {
+            "week": 14,
+            "ownerId": "992196085282050048",
+            "points": 154.04
           }
         ]
       }
